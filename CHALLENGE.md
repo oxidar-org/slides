@@ -23,7 +23,7 @@ To verify it is running, you should see log output indicating it is listening on
 | Property   | Value                          |
 |------------|--------------------------------|
 | Protocol   | WebSocket                      |
-| URL        | `ws://localhost:9001`          |
+| URL        | `wss://snakes.oxidar.org`      |
 | Frames     | Binary (not text)              |
 | Encoding   | MessagePack                    |
 
