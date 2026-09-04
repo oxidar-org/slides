@@ -8,8 +8,6 @@ layout: cover
 :root {
   --nc-accent: #CE422B;
   --nc-accent-rgb: 206, 66, 43;
-  --nc-bg: #0a0a0a;
-  --nc-surface: #141414;
 }
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 </style>
@@ -43,16 +41,16 @@ Oxidar es un espacio comunitario que nace para compartir, aprender y construir e
 
 <div style="display: flex; justify-content: center; gap: 3rem; margin-top: 1rem;">
 <div style="text-align: center;">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://oxidar.org&color=f0f0f0&bgcolor=141414" style="width: 100px; height: 100px;" />
-<p style="font-size: 0.7rem; color: rgba(255,255,255,0.5);">oxidar.org</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://oxidar.org&color=141414&bgcolor=f5f5f5" style="width: 100px; height: 100px;" />
+<p style="font-size: 0.7rem; color: rgba(0,0,0,0.45);">oxidar.org</p>
 </div>
 <div style="text-align: center;">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://github.com/oxidar-org&color=f0f0f0&bgcolor=141414" style="width: 100px; height: 100px;" />
-<p style="font-size: 0.7rem; color: rgba(255,255,255,0.5);">GitHub</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://github.com/oxidar-org&color=141414&bgcolor=f5f5f5" style="width: 100px; height: 100px;" />
+<p style="font-size: 0.7rem; color: rgba(0,0,0,0.45);">GitHub</p>
 </div>
 <div style="text-align: center;">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://t.me/%2B7PgAQVPclxIzOGQ0&color=f0f0f0&bgcolor=141414" style="width: 100px; height: 100px;" />
-<p style="font-size: 0.7rem; color: rgba(255,255,255,0.5);">Telegram</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://t.me/%2B7PgAQVPclxIzOGQ0&color=141414&bgcolor=f5f5f5" style="width: 100px; height: 100px;" />
+<p style="font-size: 0.7rem; color: rgba(0,0,0,0.45);">Telegram</p>
 </div>
 </div>
 
@@ -87,7 +85,7 @@ layout: full
 
 <div style="display: flex; justify-content: center; align-items: center; gap: 3rem;">
 <img src="https://github.com/rust-lang.png" style="width: 100px; height: 100px; border-radius: 16px; object-fit: contain;" />
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://foundation.rust-lang.org&color=f0f0f0&bgcolor=141414" style="width: 100px; height: 100px;" />
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://foundation.rust-lang.org&color=141414&bgcolor=f5f5f5" style="width: 100px; height: 100px;" />
 </div>
 
 <NcCallout type="accent" title="RustConf 2026">
@@ -252,7 +250,7 @@ layout: full
       <span style="font-size: 1.2rem;">→</span>
     </div>
     <div style="width: 100%; height: 2px; background: linear-gradient(90deg, var(--nc-accent), rgba(206,66,43,0.3));"></div>
-    <div style="display: flex; align-items: center; gap: 0.5rem; color: rgba(255,255,255,0.6); font-size: 0.8rem; font-family: monospace;">
+    <div style="display: flex; align-items: center; gap: 0.5rem; color: rgba(0,0,0,0.5); font-size: 0.8rem; font-family: monospace;">
       <span style="font-size: 1.2rem;">←</span>
       <span>state / crown / leaderboard</span>
     </div>
@@ -261,7 +259,7 @@ layout: full
   <div class="nc-card nc-highlight" style="padding: 1.5rem 2rem; text-align: center; min-width: 160px;">
     <div style="font-size: 2rem;">🐍</div>
     <div style="font-weight: 700; margin-top: 0.5rem;">snakes.oxidar.org</div>
-    <div style="font-size: 0.7rem; color: rgba(255,255,255,0.45); margin-top: 0.25rem;">WebSocket · MessagePack</div>
+    <div style="font-size: 0.7rem; color: rgba(0,0,0,0.4); margin-top: 0.25rem;">WebSocket · MessagePack</div>
   </div>
 
 </div>
@@ -350,9 +348,9 @@ layout: center
 # 🧠 Hora del Quiz!
 
 <div style="margin-top: 2rem; text-align: center;">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://quiz.com&color=f0f0f0&bgcolor=141414" style="width: 200px; height: 200px;" />
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://quiz.com&color=141414&bgcolor=f5f5f5" style="width: 200px; height: 200px;" />
 <p style="margin-top: 1rem; font-size: 1.2rem;">Escaneá el QR para entrar</p>
-<p style="color: rgba(255,255,255,0.45);">El código de entrada se muestra en pantalla</p>
+<p style="color: rgba(0,0,0,0.4);">El código de entrada se muestra en pantalla</p>
 </div>
 
 ---
@@ -397,7 +395,7 @@ layout: default
 🏆
 </div>
 
-<p style="text-align: center; color: rgba(255,255,255,0.45);">Tabla de posiciones final</p>
+<p style="text-align: center; color: rgba(0,0,0,0.4);">Tabla de posiciones final</p>
 
 ---
 layout: default
@@ -421,19 +419,19 @@ layout: full
 
 <div style="display: flex; justify-content: center; gap: 4rem;">
 <div style="text-align: center;">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://oxidar.org&color=f0f0f0&bgcolor=141414" style="width: 160px; height: 160px;" />
-<p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 0.5rem;">oxidar.org</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://oxidar.org&color=141414&bgcolor=f5f5f5" style="width: 160px; height: 160px;" />
+<p style="font-size: 0.85rem; color: rgba(0,0,0,0.5); margin-top: 0.5rem;">oxidar.org</p>
 </div>
 <div style="text-align: center;">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/oxidar-org&color=f0f0f0&bgcolor=141414" style="width: 160px; height: 160px;" />
-<p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 0.5rem;">GitHub</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/oxidar-org&color=141414&bgcolor=f5f5f5" style="width: 160px; height: 160px;" />
+<p style="font-size: 0.85rem; color: rgba(0,0,0,0.5); margin-top: 0.5rem;">GitHub</p>
 </div>
 <div style="text-align: center;">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://t.me/%2B7PgAQVPclxIzOGQ0&color=f0f0f0&bgcolor=141414" style="width: 160px; height: 160px;" />
-<p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 0.5rem;">Telegram</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://t.me/%2B7PgAQVPclxIzOGQ0&color=141414&bgcolor=f5f5f5" style="width: 160px; height: 160px;" />
+<p style="font-size: 0.85rem; color: rgba(0,0,0,0.5); margin-top: 0.5rem;">Telegram</p>
 </div>
 </div>
 
-<p style="color: rgba(255,255,255,0.45);">admin@oxidar.org</p>
+<p style="color: rgba(0,0,0,0.4);">admin@oxidar.org</p>
 
 </div>
