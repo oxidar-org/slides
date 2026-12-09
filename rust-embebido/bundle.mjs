@@ -9,7 +9,10 @@ let s = readFileSync(html, 'utf8');
 // Every image under public/ is inlined; fonts are referenced relative to the CSS.
 const mime = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', svg: 'image/svg+xml' };
 const images = ['logo.png',
-  ...['qr', 'images'].flatMap(dir => readdirSync(`public/${dir}`).map(f => `${dir}/${f}`))];
+  ...['qr', 'images'].flatMap(dir =>
+    readdirSync(`public/${dir}`, { recursive: true, withFileTypes: true })
+      .filter(e => e.isFile())
+      .map(e => `${e.parentPath.slice('public/'.length)}/${e.name}`))];
 const assets = [
   ...images.map(f => [f, `public/${f}`, mime[f.split('.').pop()]]),
   ['./fonts/press-start-2p.woff2', 'public/fonts/press-start-2p.woff2', 'font/woff2'],
