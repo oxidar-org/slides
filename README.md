@@ -7,6 +7,13 @@ Public repository for sharing slide decks from [Oxidar](https://oxidar.org) — 
 | Deck | Event | Date |
 |------|-------|------|
 | [snakear](./snakear/) | Distributed Snake Challenge Hackathon | 2026-04-11 |
+| [tandil-raytracing](./tandil-raytracing/) | De C++ a Rust: Reescribiendo un Ray Tracer — UNICEN Tandil | 2026-09-10 |
+| [rust-embebido](./rust-embebido/) | Workshop de Rust Embebido — Bariloche, Santa Fe, Tucumán y online | 2026-12-12 |
+
+## New decks
+
+New event decks are copied from the most recent one. The steps and rules are in the
+[`event-deck` skill](./.claude/skills/event-deck/SKILL.md).
 
 ## Usage
 
